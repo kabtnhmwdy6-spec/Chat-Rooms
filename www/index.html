@@ -641,6 +641,30 @@ button{
   .screen.on{animation:none!important}
 }
 
+
+/* Final Android touch polish: remove the blue pressed flash while keeping a subtle press motion */
+html, body, *, *::before, *::after { -webkit-tap-highlight-color: transparent !important; }
+button, a, [role="button"], .iq-tile, .iq-challenge-entry, #globalNav button {
+  -webkit-tap-highlight-color: transparent !important;
+  -webkit-touch-callout: none;
+  touch-action: manipulation;
+}
+.iq-tile:active, .iq-challenge-entry:active {
+  transform: scale(.985) !important;
+  filter: none !important;
+  box-shadow: none !important;
+  background-color: transparent !important;
+}
+#globalNav button:active, .iq-bottom button:active {
+  transform: scale(.98) !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+button:focus:not(:focus-visible), a:focus:not(:focus-visible), [role="button"]:focus:not(:focus-visible) {
+  outline: none !important;
+  box-shadow: none !important;
+}
 </style>
 </head>
 <body>
